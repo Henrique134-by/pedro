@@ -14,7 +14,6 @@ import {
   PanelLeftOpen,
   Menu,
   ChevronRight,
-  FlaskConical,
   ShieldCheck,
   LogOut,
 } from "lucide-react";
@@ -101,7 +100,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       .slice(0, 2)
       .join("")
       .toUpperCase() || "MC";
-  const email = user?.email ?? "Modo demonstrativo";
+  const email = user?.email ?? "Sem conta conectada";
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const current = navigation.find((item) => item.to === pathname)?.title ?? "Meu Capital";
   return (
@@ -197,9 +196,7 @@ export function AppShell({ children }: { children: ReactNode }) {
                 <ShieldCheck size={13} className="text-primary" /> Conta privada
               </span>
             ) : (
-              <span className="demo-pill">
-                <FlaskConical size={13} /> Modo demonstrativo
-              </span>
+              <span className="demo-pill">Sem conexão</span>
             )}
             <span className="avatar small" title={displayName}>
               {initials}
@@ -220,7 +217,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           <span>
             {isAuthenticated
               ? "Dados privados · Protegidos por Supabase"
-              : "Interface demonstrativa · Nenhum dado real"}
+              : "Conecte o Supabase para salvar seus dados"}
           </span>
         </footer>
       </div>

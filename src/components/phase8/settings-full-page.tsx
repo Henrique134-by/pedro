@@ -87,7 +87,7 @@ export function SettingsFullPage() {
               <span>
                 {isSupabaseConfigured
                   ? "Acesso protegido por autenticação e RLS individual"
-                  : "Modo demonstrativo local"}
+                  : "Banco de dados não conectado"}
               </span>
             </div>
           </div>
@@ -98,7 +98,7 @@ export function SettingsFullPage() {
             <LockKeyhole size={26} />
           </span>
           <h2>Sua conta</h2>
-          <p>{user?.email ?? "Modo demonstrativo"}</p>
+          <p>{user?.email ?? "Sem conta conectada"}</p>
           <div className="panel-footnote">
             {isSupabaseConfigured
               ? "Seus dados são privados, vinculados ao seu usuário e protegidos por Supabase Auth + RLS."

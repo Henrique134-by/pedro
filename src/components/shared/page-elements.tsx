@@ -1,6 +1,7 @@
-import { Info, ArrowUpRight, ArrowDownRight, type LucideIcon } from "lucide-react";
+import { ArrowUpRight, ArrowDownRight, type LucideIcon } from "lucide-react";
 import type { ReactNode } from "react";
 import { formatMoney } from "@/lib/format";
+
 export function PageHeading({
   title,
   description,
@@ -24,18 +25,7 @@ export function PageHeading({
     </div>
   );
 }
-export function DemoNotice() {
-  return (
-    <div className="demo-notice">
-      <Info size={15} />
-      <span>
-        Você está explorando o Meu Capital. <strong>Todos os valores são exemplos</strong> e não
-        representam suas finanças.
-      </span>
-      <span className="notice-tag">FASE 1</span>
-    </div>
-  );
-}
+
 export function SectionTitle({
   title,
   subtitle,
@@ -55,6 +45,7 @@ export function SectionTitle({
     </div>
   );
 }
+
 export function StatCard({
   label,
   value,
@@ -85,7 +76,6 @@ export function StatCard({
         <span className={negative ? "trend muted-trend" : "trend"}>
           {negative ? <ArrowDownRight size={13} /> : <ArrowUpRight size={13} />} {trend}
         </span>
-        <span className="example-label">Exemplo</span>
       </div>
     </div>
   );

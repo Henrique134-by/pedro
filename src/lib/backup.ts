@@ -5,7 +5,7 @@
  * - Valida estrutura, versão, nomes de tabela permitidos e protege contra protótipo inválido.
  * - Restaura em ordem de dependência (pais antes de filhos) com escolha explícita:
  *   "skip" (ignora registros já existentes) ou "upsert" (atualiza registros existentes pelo ID).
- * - Nunca apaga registros existentes nem mistura dados demonstrativos.
+ * - Nunca apaga registros existentes nem insere dados fictícios.
  */
 
 import { supabase, isSupabaseConfigured } from "@/lib/supabase";
